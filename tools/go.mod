@@ -12,7 +12,7 @@ tool (
 require (
 	github.com/bobg/mingo v0.19.0
 	github.com/go-git/go-billy/v5 v5.9.2
-	github.com/go-git/go-git/v5 v5.19.3
+	github.com/go-git/go-git/v5 v5.19.4
 	github.com/golangci/golangci-lint/v2 v2.15.0
 	github.com/k1LoW/errors v1.2.1
 	golang.org/x/mod v0.43.0

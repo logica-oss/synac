@@ -15,7 +15,7 @@ require (
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/golangci/golangci-lint/v2 v2.16.0
 	github.com/k1LoW/errors v1.2.1
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 )
 
 require (

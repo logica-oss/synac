@@ -50,7 +50,7 @@ jobs:
       - name: Sync Agent Config
         run: task run || true
       - name: Autofix Text
-        uses: logica-oss/actions-toolkit/autofix-text@a4978d282304d2773d1b2ec173defb4050e37252 # v1.2.9
+        uses: logica-oss/actions-toolkit/autofix-text@71e16df8eb77a0337257dee43bab1df592fea06b # v1.2.10
         with:
           markdown-globs: |
             **/*.{md,markdown}
